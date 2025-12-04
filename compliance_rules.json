@@ -1,0 +1,77 @@
+{
+    "R1": {
+        "rule": "Contract must include a confidentiality clause.",
+        "keywords": ["confidential", "non-disclosure", "NDA"],
+        "category": "Confidentiality"
+    },
+    "R2": {
+        "rule": "Contract must specify the governing law.",
+        "keywords": ["governing law", "jurisdiction"],
+        "category": "Legal"
+    },
+    "R3": {
+        "rule": "Contract must include termination clauses.",
+        "keywords": ["termination", "end of contract", "cancel"],
+        "category": "Termination"
+    },
+    "R4": {
+        "rule": "Payment terms must be clearly defined.",
+        "keywords": ["payment", "invoice", "due date"],
+        "category": "Finance"
+    },
+    "R5": {
+        "rule": "Contract must include liability limitations.",
+        "keywords": ["liability", "responsibility", "limits"],
+        "category": "Liability"
+    },
+    "R6": {
+        "rule": "Contract must mention dispute resolution methods.",
+        "keywords": ["arbitration", "mediation", "dispute resolution"],
+        "category": "Legal"
+    },
+    "R7": {
+        "rule": "Contract must specify contract duration.",
+        "keywords": ["duration", "term", "period"],
+        "category": "General"
+    },
+    "R8": {
+        "rule": "Contract must define roles and responsibilities.",
+        "keywords": ["role", "responsibility", "obligation"],
+        "category": "Operations"
+    },
+    "R9": {
+        "rule": "Contract must include intellectual property rights.",
+        "keywords": ["IP", "intellectual property", "ownership"],
+        "category": "IP"
+    },
+    "R10": {
+        "rule": "Contract must comply with applicable laws.",
+        "keywords": ["compliance", "law", "regulation"],
+        "category": "Legal"
+    },
+    "R11": {
+        "rule": "Contract must include force majeure clause.",
+        "keywords": ["force majeure", "unforeseeable", "events"],
+        "category": "General"
+    },
+    "R12": {
+        "rule": "Contract must define penalties for breaches.",
+        "keywords": ["penalty", "breach", "fine"],
+        "category": "Liability"
+    },
+    "R13": {
+        "rule": "Contract must define renewal process.",
+        "keywords": ["renewal", "extend", "re-sign"],
+        "category": "General"
+    },
+    "R14": {
+        "rule": "Contract must include signature sections.",
+        "keywords": ["signature", "signatory", "authorized"],
+        "category": "Formalities"
+    },
+    "R15": {
+        "rule": "Contract must protect personal data privacy.",
+        "keywords": ["personal data", "privacy", "GDPR"],
+        "category": "Data Protection"
+    }
+}
